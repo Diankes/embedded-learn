@@ -137,3 +137,25 @@ seeing registers, memory and pins together. Parts 1, 2 and 4 are its foundations
   the env at `~/.espressif/v6.1/esp-idf`.
 - [Compiler Explorer](https://godbolt.org): C on the left, RISC-V instructions on the right (pick "RISC-V rv32gc gcc").
 - KingstVIS manual: inside the env, `~/.local/opt/KingstVIS-3.6.6/Resource/ug-en.pdf`.
+
+---
+
+### Reference Files
+1. Instruction Formats & Machine Code
+
+• RISC-V Instruction Set Manual Repository. View the source files and release builds on the RISC-V ISA Manual GitHub (check the Releases section for compiled PDF/HTML snapshots of Volume I: Unprivileged Architecture). [1] (https://github.com/riscv/riscv-isa-manual)
+
+2. Registers & Calling Conventions
+
+• RISC-V ELF psABI Specification (HTML View). Read the rendered specification directly on the RISC-V ABIs Specification Site under the Register Convention and Procedure Calling Convention sections.
+• RISC-V ELF psABI Source Repository. View the underlying AsciiDoc source files on the RISC-V ELF psABI GitHub. [1] (https://riscv-non-isa.github.io/riscv-elf-psabi-doc/), [2] (https://github.com/riscv-non-isa/riscv-elf-psabi-doc)
+
+3. Memory Addresses (0x4200a77e)
+
+• ESP32-C6 Technical Reference Manual. Download the official ESP32-C6 Technical Reference Manual PDF and look up the Address Mapping table in the System and Memory chapter.
+• ESP32-C6 Hardware Reference Portal. Browse related chip documentation on the Espressif ESP32-C6 Hardware Reference Page. [1] (https://documentation.espressif.com/esp32-c6_technical_reference_manual_en.pdf), [2] (https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/hw-reference/index.html)
+
+4. Struct Layout & Local Variables
+
+• ESP-IDF esp_chip_info.h Header. Inspect the exact esp_chip_info_t struct definition and member types on the Espressif ESP-IDF GitHub. [1] (https://github.com/espressif/esp-idf/blob/master/components/esp_hw_support/include/esp_chip_info.h)
+Once you walk through the bit encodings or stack offsets using these docs, let me know if you want to verify your breakdown!
